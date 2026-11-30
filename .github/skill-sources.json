@@ -18,7 +18,7 @@
     "blume-migrate": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume-migrate",
-      "commit": "da14fd13bae17ea7935cd842b8637a6e763ee34b"
+      "commit": "349e9f7e357c648905fdff4388159e80307ecdc5"
     },
     "blume-update-docs": {
       "repo": "haydenbleasel/blume",
@@ -178,62 +178,62 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "2f843fdad11662be81cc2e0de6114fdde6c59502"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-captions",
-      "commit": "2f843fdad11662be81cc2e0de6114fdde6c59502"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-create": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-create",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-docs": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-docs",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-interactivity": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-interactivity",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-maps",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "2f843fdad11662be81cc2e0de6114fdde6c59502"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-multimedia",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-render": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-render",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-saas": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-saas",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-studio": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-studio",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "remotion-upgrade": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-upgrade",
-      "commit": "c1de64d7e260e83cdaf5ff379583d7067c128d20"
+      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
     },
     "request-refactor-plan": {
       "repo": "mattpocock/skills",
@@ -270,7 +270,7 @@
     "setup-matt-pocock-skills": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa"
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9"
     },
     "shadcn": {
       "repo": "shadcn-ui/ui",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "11ca2b3bdd555649f278ee348c32a9302b24dcf1"
+      "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
