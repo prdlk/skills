@@ -1,0 +1,100 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -35,9 +35,24 @@
+ ├── src/AGENTS.md                   ← **Parent context:** `../AGENTS.md`
+ │   ├── src/components/AGENTS.md    ← **Parent context:** `../AGENTS.md`
+ │   └── src/utils/AGENTS.md         ← **Parent context:** `../AGENTS.md`
+-└── docs/AGENTS.md                  ← **Parent context:** `../AGENTS.md`
++└── docs/                           ← Documentation directory: no AGENTS.md
+ ```
+ 
++## Documentation Directories
++
++Never create an AGENTS.md in a documentation directory: any directory named
++`docs`, `doc`, or `documentation` (case-insensitive, at any depth, e.g.
++`docs/`, `packages/web/docs/`), or any directory below one. Their content is
++already prose, and documentation site generators often publish every Markdown
++file in them.
++
++- Leave documentation directories out of the work plan entirely: don't read
++  them to generate content, and don't write, update, or delete AGENTS.md there.
++- Still list a documentation directory in its parent's Subdirectories table,
++  but without a "(see …/AGENTS.md)" pointer.
++- If an AGENTS.md already exists inside one, leave it untouched and mention
++  its path in the final report so the user can decide whether to remove it.
++
+ ## Loading Model
+ 
+ Stock Claude Code discovers nested `CLAUDE.md` by basename and never loads a
+@@ -106,17 +121,18 @@
+ 
+ ```
+ Task(subagent_type="explore", model="haiku",
+-  prompt="List all directories recursively. Exclude: node_modules, .git, dist, build, __pycache__, .venv, coverage, .next, .nuxt")
++  prompt="List all directories recursively. Exclude: node_modules, .git, dist, build, __pycache__, .venv, coverage, .next, .nuxt, and documentation directories (any directory named docs, doc, or documentation, and everything below it). Report the documentation directories separately.")
+ ```
+ 
+ ### Step 2: Create Work Plan
+ 
+-Generate todo items for each directory, organized by depth level:
++Generate todo items for each directory, organized by depth level. Documentation
++directories get no todo item (see Documentation Directories):
+ 
+ ```
+ Level 0: / (root)
+-Level 1: /src, /docs, /tests
+-Level 2: /src/components, /src/utils, /docs/api
++Level 1: /src, /tests
++Level 2: /src/components, /src/utils
+ ...
+ ```
+ 
+@@ -154,15 +170,19 @@
+ | Check | How to Verify | Corrective Action |
+ |-------|--------------|-------------------|
+ | Parent references resolve | Read each AGENTS.md, check the `**Parent context:**` path exists | Fix path or remove orphan |
+-| No orphaned AGENTS.md | Compare AGENTS.md locations to directory structure | Delete orphaned files |
+-| Completeness | List all directories, check for AGENTS.md | Generate missing files |
++| No orphaned AGENTS.md | Compare AGENTS.md locations to directory structure | Delete orphaned files (never inside documentation directories) |
++| Completeness | List all non-documentation directories, check for AGENTS.md | Generate missing files |
++| None in documentation directories | Find AGENTS.md under `docs`, `doc`, or `documentation` | Report the paths; don't delete |
+ | Timestamps current | Check the `**Generated:**` / `**Updated:**` dates | Regenerate outdated files |
+ 
+ Validation script pattern:
+ ```bash
+-# Find all AGENTS.md files
+-find . -name "AGENTS.md" -type f
++# Find all AGENTS.md files outside documentation directories
++find . -name "AGENTS.md" -type f -not -ipath "*/docs/*" -not -ipath "*/doc/*" -not -ipath "*/documentation/*"
+ 
++# AGENTS.md files inside documentation directories (should be empty; report any)
++find . -name "AGENTS.md" -type f \( -ipath "*/docs/*" -o -ipath "*/doc/*" -o -ipath "*/documentation/*" \)
++
+ # Check parent references
+ grep -r "\*\*Parent context:\*\*" --include="AGENTS.md" .
+ ```
+@@ -182,6 +202,7 @@
+ 
+ | Condition | Action |
+ |-----------|--------|
++| Documentation directory (`docs`, `doc`, `documentation`, or below) | **Skip** - never create AGENTS.md |
+ | No files, no subdirectories | **Skip** - do not create AGENTS.md |
+ | No files, has subdirectories | Create minimal AGENTS.md with subdirectory listing only |
+ | Has only generated files (*.min.js, *.map) | Skip or minimal AGENTS.md |
+@@ -222,6 +243,7 @@
+ - [ ] Incorrect file names
+ - [ ] Broken parent references
+ - [ ] Missing important files
++- [ ] AGENTS.md inside documentation directories
+ 
+ ## Example Output
+ 
+@@ -245,7 +267,7 @@
+ | Directory | Purpose |
+ |-----------|---------|
+ | `src/` | Application source code (see `src/AGENTS.md`) |
+-| `docs/` | Documentation (see `docs/AGENTS.md`) |
++| `docs/` | Project documentation |
+ | `tests/` | Test suites (see `tests/AGENTS.md`) |
+ 
+ ## For AI Agents

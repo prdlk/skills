@@ -1,0 +1,17 @@
+{
+	"name": "vicinae-extensions",
+	"private": true,
+	"workspaces": [
+		"extensions/*",
+		"packages/*"
+	],
+	"scripts": {
+		"format": "biome format --write",
+		"format:check": "biome format"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.2",
+		"@types/node": "^24.9.2",
+		"typescript": "^5.9.2"
+	}
+}

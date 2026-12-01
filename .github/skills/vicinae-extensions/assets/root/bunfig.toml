@@ -1,0 +1,4 @@
+# npm-style hoisting: vici's typecheck needs @types/node and react's types,
+# which bun's isolated linker leaves out of each extension's node_modules.
+[install]
+linker = "hoisted"
