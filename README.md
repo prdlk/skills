@@ -47,6 +47,8 @@ Or run `/skills:build-new-skill <name> [doc-url ...]` in omp (or `/skill:skill-b
 
 ## Upstream sync
 
-Skills vendored from other repositories are listed in `.github/skill-sources.json` (`repo`, `path`, optional `ref` branch, tag, or full commit SHA; pin to a tag or commit when upstream has removed the skill from its default branch). The `Sync skills` workflow (`.github/workflows/sync-skills.yml`) runs every Monday, Wednesday, and Friday at 06:17 UTC and on demand: it replaces each listed skill with the upstream copy, records the upstream `commit`, and pushes any changes to the default branch. Local edits to a listed skill are overwritten; skills absent from the manifest are left alone.
+Skills vendored from other repositories are listed in `.github/skill-sources.json` (`repo`, `path`, optional `ref` branch, tag, or full commit SHA; pin to a tag or commit when upstream has removed the skill from its default branch). The `Sync skills` workflow (`.github/workflows/sync-skills.yml`) runs every Monday, Wednesday, and Friday at 06:17 UTC and on demand: it replaces each listed skill with the upstream copy, records the upstream `commit`, and pushes any changes to the default branch. Direct edits to a listed skill are overwritten; skills absent from the manifest are left alone.
+
+To keep a local change to a vendored skill, put it in `.github/skill-patches/<name>.patch`, a unified diff relative to the skill directory (`a/SKILL.md`, `b/SKILL.md`). The sync applies it to every fresh upstream copy. If upstream changes make it stop applying, that skill fails the sync and keeps its current contents until the patch is refreshed. `deepinit` uses this to never create `AGENTS.md` in documentation directories.
 
 Run it locally with `.github/scripts/sync-skills.sh [skill...]`.
