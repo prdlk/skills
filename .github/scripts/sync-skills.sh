@@ -8,11 +8,17 @@
 # `ref` is optional (default: the repo's default branch); a full commit SHA pins
 # a skill that upstream has since removed. `path` may be "." for a repo whose
 # root is the skill. `commit` is written by this script.
+#
+# Local changes to a vendored skill live in .github/skill-patches/<name>.patch, a
+# unified diff relative to the skill directory (a/SKILL.md, b/SKILL.md). It is
+# applied to every fresh upstream copy; if it no longer applies, that skill fails
+# and keeps its current contents.
 set -euo pipefail
 
 root=$(git rev-parse --show-toplevel)
 manifest="$root/.github/skill-sources.json"
 skills_dir="$root/.github/skills"
+patches_dir="$root/.github/skill-patches"
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 
@@ -105,6 +111,12 @@ while IFS=$'\t' read -r repo ref <&3; do
     upstream_name=$(skill_name "$stage/SKILL.md")
     if [[ $upstream_name != "$name" ]]; then
       echo "::error::$name: upstream SKILL.md is named '$upstream_name'"
+      failed+=("$name")
+      continue
+    fi
+    patch="$patches_dir/$name.patch"
+    if [[ -f $patch ]] && ! (cd "$stage" && git apply --whitespace=nowarn "$patch"); then
+      echo "::error::$name: $patch no longer applies to $repo@${commit:0:12}; refresh it"
       failed+=("$name")
       continue
     fi
