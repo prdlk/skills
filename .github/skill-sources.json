@@ -28,7 +28,7 @@
     "cloudflare": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
-      "commit": "ff191de7d903788eceaf516a514ae7d3b56b924a"
+      "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
     },
     "cloudflare-email-service": {
       "repo": "cloudflare/skills",
@@ -178,7 +178,7 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475"
+      "commit": "8e7b9e9fc36394e91ce6a9f434045a2b46c4d3cc"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501"
+      "commit": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
