@@ -99,7 +99,7 @@
     "improve-codebase-architecture": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/improve-codebase-architecture",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa"
+      "commit": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1"
     },
     "interface-design": {
       "repo": "Dammyjay93/interface-design",
@@ -168,7 +168,7 @@
     "react": {
       "repo": "vercel-labs/json-render",
       "path": "skills/react",
-      "commit": "9301e64eb556f972c21eb471ae851603cab65e6b"
+      "commit": "13ada594758b43325c5cb75bef3a3c29d16beee1"
     },
     "react-email": {
       "repo": "vercel-labs/json-render",
@@ -270,12 +270,12 @@
     "setup-matt-pocock-skills": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9"
+      "commit": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1"
     },
     "shadcn": {
       "repo": "shadcn-ui/ui",
       "path": "skills/shadcn",
-      "commit": "968d8cb9dc42ae5d52e8fd356cf84596ec832a26"
+      "commit": "a3ba5d44947e53034ac124f728e20b3b5b20e53f"
     },
     "stop-slop": {
       "repo": "hardikpandya/stop-slop",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f"
+      "commit": "0cc7527f7ab6308c7049d548f4e12e4ab58c09bb"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
