@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.prdlk.example",
+  "name": "Example",
+  "version": "0.1.0",
+  "author": "prdlk",
+  "license": "MIT",
+  "description": "Shows the example status in the bar and opens a quick overlay.",
+  "kinds": ["service", "bar-widget", "overlay"],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml",
+    "overlay": "Overlay.qml"
+  },
+  "barWidget": {
+    "displayName": "Example",
+    "description": "Example status with a click-to-open overlay.",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
