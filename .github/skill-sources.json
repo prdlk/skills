@@ -28,7 +28,7 @@
     "cloudflare": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
-      "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
+      "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939"
     },
     "cloudflare-email-service": {
       "repo": "cloudflare/skills",
@@ -83,7 +83,7 @@
     "grilling": {
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
-      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4"
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
     },
     "gum": {
       "repo": "hogdanish/dotfiles",
@@ -168,7 +168,7 @@
     "react": {
       "repo": "vercel-labs/json-render",
       "path": "skills/react",
-      "commit": "13ada594758b43325c5cb75bef3a3c29d16beee1"
+      "commit": "1a88c651dc7c2ec7042364cf1332ed256d9361db"
     },
     "react-email": {
       "repo": "vercel-labs/json-render",
@@ -178,7 +178,7 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "6bfe51c0154564f7f307886a1ba39d4afc3bf5b3"
+      "commit": "63820cbc2d995efe2f35476bc3bc2f21c1e9ef7c"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
@@ -208,7 +208,7 @@
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "6bfe51c0154564f7f307886a1ba39d4afc3bf5b3"
+      "commit": "63820cbc2d995efe2f35476bc3bc2f21c1e9ef7c"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
@@ -218,7 +218,7 @@
     "remotion-render": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-render",
-      "commit": "6bfe51c0154564f7f307886a1ba39d4afc3bf5b3"
+      "commit": "63820cbc2d995efe2f35476bc3bc2f21c1e9ef7c"
     },
     "remotion-saas": {
       "repo": "remotion-dev/remotion",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "ad81b313fe9708039bde40a286605540bab736e9"
+      "commit": "7a2be2524d438f1b9518172cdefcafde63d8ef9a"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",

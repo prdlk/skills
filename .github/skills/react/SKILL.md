@@ -7,6 +7,12 @@ description: React renderer for json-render that turns JSON specs into React com
 
 React renderer that converts JSON specs into React component trees.
 
+## Installation
+
+```bash
+npm install @json-render/react @json-render/core
+```
+
 ## Quick Start
 
 Import the registry from the catalog example below and wrap `Renderer` in `JSONUIProvider`.
@@ -312,3 +318,13 @@ const Card = ({ props, children }: BaseComponentProps<{ title?: string }>) => (
 | `BaseComponentProps`    | Catalog-agnostic base type for reusable component libraries                                           |
 | `EventHandle`           | Event handle type (`emit`, `shouldPreventDefault`, `bound`)                                           |
 | `ComponentContext`      | Typed component context (catalog-aware)                                                               |
+
+## Server and RSC Rendering (`@json-render/react/server`)
+
+Use `@json-render/react/server` to render specs inside React Server Components or Node SSR with no `"use client"` boundary or client runtime overhead:
+
+- Exports: `renderSpec(spec, options)`, `<ServerRenderer spec={spec} ... />`, `materializeSpec(result, options)`, and types `ServerComponentProps`, `ServerComponent`, `ServerComponents<C>`, `ServerRegistry`, `ServerRenderOptions`, `ServerRendererProps`.
+- Type component maps with `satisfies ServerComponents<typeof catalog>`. Components receive `{ props, children, slots }` only (no `emit` or `on`), supporting sync Server Components, `async` Server Components, and `"use client"` islands.
+- Supports read-only expressions (`$state`, `$cond`, `$item`, `$index`, `$computed`, `$template`), `visible`, `repeat`, named `slots`, directives, and optional post-resolution `catalog` validation.
+- Rejects `on`, `watch`, `$bindState`, and `$bindItem` by default (`clientFeatures: "error"`); pass `clientFeatures: "strip"` to keep static output.
+- Throws `StaticEvalError` by default on element errors; pass `onError` to return fallback JSX or `null` to drop only the failing subtree.
