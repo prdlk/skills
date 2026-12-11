@@ -178,7 +178,7 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "63820cbc2d995efe2f35476bc3bc2f21c1e9ef7c"
+      "commit": "0105051984155e424cd72ed16858f833008e7ee3"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
@@ -208,7 +208,7 @@
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "63820cbc2d995efe2f35476bc3bc2f21c1e9ef7c"
+      "commit": "0105051984155e424cd72ed16858f833008e7ee3"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
@@ -315,7 +315,7 @@
     "tdd": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/tdd",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa"
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da"
     },
     "tldraw-offline": {
       "repo": "NousResearch/hermes-agent",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "7a2be2524d438f1b9518172cdefcafde63d8ef9a"
+      "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
