@@ -28,7 +28,7 @@
     "cloudflare": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
-      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913"
+      "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
     },
     "cloudflare-email-service": {
       "repo": "cloudflare/skills",
@@ -63,7 +63,7 @@
     "find-skills": {
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
-      "commit": "57217cf86ba38148a57af9e90d14a4c049558330"
+      "commit": "aa68c188ed117887708f51c7cc051a837e2f955f"
     },
     "golang-pro": {
       "repo": "Jeffallan/claude-skills",
@@ -178,62 +178,62 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-captions",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-create": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-create",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-docs": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-docs",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-interactivity": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-interactivity",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-maps",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-multimedia",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-render": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-render",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-saas": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-saas",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-studio": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-studio",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "remotion-upgrade": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-upgrade",
-      "commit": "6334849095ea853a2a3b1ef50c96ec52372b801c"
+      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
     },
     "request-refactor-plan": {
       "repo": "mattpocock/skills",
@@ -270,7 +270,7 @@
     "setup-matt-pocock-skills": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "665a2d04a818b88e57e5f535f958794134857c25"
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
     },
     "shadcn": {
       "repo": "shadcn-ui/ui",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1"
+      "commit": "0bf07719b412086693192540fadcb6a25da4cea3"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
