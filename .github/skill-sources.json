@@ -13,27 +13,27 @@
     "blume": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume",
-      "commit": "da14fd13bae17ea7935cd842b8637a6e763ee34b"
+      "commit": "901b79d01de1e89cb70c79073a86635be162a14e"
     },
     "blume-migrate": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume-migrate",
-      "commit": "349e9f7e357c648905fdff4388159e80307ecdc5"
+      "commit": "901b79d01de1e89cb70c79073a86635be162a14e"
     },
     "blume-update-docs": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume-update-docs",
-      "commit": "da14fd13bae17ea7935cd842b8637a6e763ee34b"
+      "commit": "901b79d01de1e89cb70c79073a86635be162a14e"
     },
     "cloudflare": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
-      "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96"
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad"
     },
     "cloudflare-email-service": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare-email-service",
-      "commit": "5108325ecceabc899c761e07aa617b09c02445ee"
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
@@ -48,7 +48,7 @@
     "design-taste-frontend": {
       "repo": "Leonxlnx/taste-skill",
       "path": "skills/taste-skill",
-      "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
     },
     "duckdb-docs": {
       "repo": "duckdb/duckdb-skills",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "0bf07719b412086693192540fadcb6a25da4cea3"
+      "commit": "33026f90ac8b5f9953d8e4c8c33c7c695b072d1e"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
