@@ -63,7 +63,7 @@
     "find-skills": {
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
-      "commit": "aa68c188ed117887708f51c7cc051a837e2f955f"
+      "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75"
     },
     "golang-pro": {
       "repo": "Jeffallan/claude-skills",
@@ -168,7 +168,7 @@
     "react": {
       "repo": "vercel-labs/json-render",
       "path": "skills/react",
-      "commit": "1a88c651dc7c2ec7042364cf1332ed256d9361db"
+      "commit": "0e1893d47fe889fdf0e31c567e81675104aaab00"
     },
     "react-email": {
       "repo": "vercel-labs/json-render",
@@ -178,7 +178,7 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
+      "commit": "758a0896ba0b0c245f3ad68d32da117da36f19b0"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
@@ -198,7 +198,7 @@
     "remotion-interactivity": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-interactivity",
-      "commit": "0347e32d4f6da68c2625673751dba0af4a16e647"
+      "commit": "758a0896ba0b0c245f3ad68d32da117da36f19b0"
     },
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
@@ -270,7 +270,7 @@
     "setup-matt-pocock-skills": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
     },
     "shadcn": {
       "repo": "shadcn-ui/ui",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "33026f90ac8b5f9953d8e4c8c33c7c695b072d1e"
+      "commit": "52f80ca2a9afda6bd8496ef2dfc51185c6f89034"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
