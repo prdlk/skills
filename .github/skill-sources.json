@@ -250,7 +250,7 @@
     "rust-async-patterns": {
       "repo": "wshobson/agents",
       "path": "plugins/systems-programming/skills/rust-async-patterns",
-      "commit": "42203085cfc5736204bf0f6d436dff7e1da0bf3f"
+      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
     },
     "rust-best-practices": {
       "repo": "apollographql/skills",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "8b5fb8cac306bca82d2842e99231f3ff561955ef"
+      "commit": "5d580c32798bb449a667760551e4aeec8c257093"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
