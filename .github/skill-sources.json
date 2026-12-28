@@ -43,7 +43,7 @@
     "deepinit": {
       "repo": "Yeachan-Heo/oh-my-claudecode",
       "path": "skills/deepinit",
-      "commit": "b8fe8682ae5b3696d96ef43225c06b7461327a26"
+      "commit": "64b4d84ff4f62b68307b01fa052d7dee4002e7d5"
     },
     "design-taste-frontend": {
       "repo": "Leonxlnx/taste-skill",
@@ -99,7 +99,7 @@
     "improve-codebase-architecture": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/improve-codebase-architecture",
-      "commit": "665a2d04a818b88e57e5f535f958794134857c25"
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
     },
     "interface-design": {
       "repo": "Dammyjay93/interface-design",
@@ -178,62 +178,62 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-captions",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-create": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-create",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-docs": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-docs",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-interactivity": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-interactivity",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-maps",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-multimedia",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-render": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-render",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-saas": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-saas",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-studio": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-studio",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "remotion-upgrade": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-upgrade",
-      "commit": "0b18840f2ee2e68a4f493ab6eb482676da990a35"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
     },
     "request-refactor-plan": {
       "repo": "mattpocock/skills",
@@ -330,7 +330,7 @@
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "5d580c32798bb449a667760551e4aeec8c257093"
+      "commit": "336a501bafa5d34c3d91f39b45d35636d410252b"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
