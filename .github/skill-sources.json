@@ -63,7 +63,7 @@
     "find-skills": {
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
-      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e"
     },
     "golang-pro": {
       "repo": "Jeffallan/claude-skills",
@@ -178,7 +178,7 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
@@ -203,12 +203,12 @@
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-maps",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d"
     },
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
