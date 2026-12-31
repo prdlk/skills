@@ -80,7 +80,7 @@
     },
     "golang-pro": {
       "repo": "Jeffallan/claude-skills",
-      "path": "skills/golang-pro",
+      "path": "plugin/skills/golang-pro",
       "commit": "67c1961b180dc92cf08983344627109e983e8f51",
       "group": "go"
     },
@@ -101,12 +101,6 @@
       "path": "skills/productivity/grilling",
       "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
       "group": "engineering"
-    },
-    "gum": {
-      "repo": "hogdanish/dotfiles",
-      "path": "claude-code/skills/gum",
-      "commit": "9048f07906aaccbdf69e80d3973d1e75d1eea794",
-      "group": "devtools"
     },
     "high-end-visual-design": {
       "repo": "Leonxlnx/taste-skill",
