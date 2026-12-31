@@ -81,7 +81,7 @@
     "golang-pro": {
       "repo": "Jeffallan/claude-skills",
       "path": "plugin/skills/golang-pro",
-      "commit": "67c1961b180dc92cf08983344627109e983e8f51",
+      "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
       "group": "go"
     },
     "grill-me": {
@@ -206,73 +206,73 @@
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-captions",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-create": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-create",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-docs": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-docs",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-interactivity": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-interactivity",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-maps",
-      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-multimedia",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-render": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-render",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-saas": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-saas",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-studio": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-studio",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "remotion-upgrade": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-upgrade",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "commit": "6284293f88ef158711eccf48d483dbdc09de6df6",
       "group": "remotion"
     },
     "request-refactor-plan": {
