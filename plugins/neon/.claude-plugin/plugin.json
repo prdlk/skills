@@ -1,0 +1,10 @@
+{
+  "name": "neon",
+  "description": "Neon / Lakebase Postgres backend: database, auth, functions, object storage, AI gateway, realtime.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

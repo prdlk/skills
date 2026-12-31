@@ -1,0 +1,10 @@
+{
+  "name": "remotion",
+  "description": "Remotion video creation, rendering, captions, and Studio.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "rust",
+  "description": "Rust guidelines, async patterns, and testing.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

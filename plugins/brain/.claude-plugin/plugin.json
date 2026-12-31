@@ -1,0 +1,10 @@
+{
+  "name": "brain",
+  "description": "Obsidian brain vault workflows: plan, review, reflect, ruminate, meditate.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

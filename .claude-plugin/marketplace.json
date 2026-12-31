@@ -1,15 +1,105 @@
 {
   "name": "prdlk",
-  "description": "Skills for cross-platform agentic development.",
+  "description": "Skills for cross-platform agentic development, grouped into per-scope plugins.",
   "owner": {
     "name": "prdlk",
     "url": "https://github.com/prdlk"
   },
   "plugins": [
     {
-      "name": "skills",
-      "source": "./",
-      "description": "All prdlk skills."
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Docs lookup, skill discovery, starred-repo search, and the skill builder. Baseline for every session."
+    },
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Engineering workflow: design grilling, TDD, prototyping, QA, refactor planning, codebase architecture, merge conflicts, PR diagrams."
+    },
+    {
+      "name": "brain",
+      "source": "./plugins/brain",
+      "description": "Obsidian brain vault workflows: plan, review, reflect, ruminate, meditate."
+    },
+    {
+      "name": "orchestration",
+      "source": "./plugins/orchestration",
+      "description": "Multi-agent work across worktrees with workmux and Orca: spawn, coordinate, rebase, merge, open PRs."
+    },
+    {
+      "name": "browser",
+      "source": "./plugins/browser",
+      "description": "Browser automation with Ardia and Obscura."
+    },
+    {
+      "name": "leaf",
+      "source": "./plugins/leaf",
+      "description": "Show documents, plans, and diffs to a human for review in the leaf terminal reader."
+    },
+    {
+      "name": "devtools",
+      "source": "./plugins/devtools",
+      "description": "Local developer tooling: mise, Doppler, gum, openlogs."
+    },
+    {
+      "name": "desktop",
+      "source": "./plugins/desktop",
+      "description": "Linux desktop extension authoring: kitty, Omarchy shell plugins, Vicinae."
+    },
+    {
+      "name": "docs",
+      "source": "./plugins/docs",
+      "description": "Documentation sites with Blume, AGENTS.md hierarchies, and de-slopped prose."
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "UI and visual design direction, UX laws, design critique, tldraw canvases."
+    },
+    {
+      "name": "frontend",
+      "source": "./plugins/frontend",
+      "description": "React-ecosystem libraries: TanStack, shadcn/ui, json-render, React Email, web performance."
+    },
+    {
+      "name": "remotion",
+      "source": "./plugins/remotion",
+      "description": "Remotion video creation, rendering, captions, and Studio."
+    },
+    {
+      "name": "rust",
+      "source": "./plugins/rust",
+      "description": "Rust guidelines, async patterns, and testing."
+    },
+    {
+      "name": "go",
+      "source": "./plugins/go",
+      "description": "Idiomatic, concurrent Go."
+    },
+    {
+      "name": "typescript",
+      "source": "./plugins/typescript",
+      "description": "Strict, precise TypeScript."
+    },
+    {
+      "name": "python",
+      "source": "./plugins/python",
+      "description": "Python projects with uv."
+    },
+    {
+      "name": "cloudflare",
+      "source": "./plugins/cloudflare",
+      "description": "Cloudflare developer platform and Zero Trust: Workers, Durable Objects, Agents SDK, Sandbox, storage, CLIs."
+    },
+    {
+      "name": "neon",
+      "source": "./plugins/neon",
+      "description": "Neon / Lakebase Postgres backend: database, auth, functions, object storage, AI gateway, realtime."
+    },
+    {
+      "name": "data",
+      "source": "./plugins/data",
+      "description": "DuckDB querying and docs, and Absurd durable workflows."
     }
   ]
 }

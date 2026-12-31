@@ -1,0 +1,10 @@
+{
+  "name": "desktop",
+  "description": "Linux desktop extension authoring: kitty, Omarchy shell plugins, Vicinae.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

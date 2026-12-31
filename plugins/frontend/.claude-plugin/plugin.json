@@ -1,0 +1,10 @@
+{
+  "name": "frontend",
+  "description": "React-ecosystem libraries: TanStack, shadcn/ui, json-render, React Email, web performance.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

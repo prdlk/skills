@@ -1,0 +1,10 @@
+{
+  "name": "browser",
+  "description": "Browser automation with Ardia and Obscura.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

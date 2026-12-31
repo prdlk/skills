@@ -1,0 +1,10 @@
+{
+  "name": "core",
+  "description": "Docs lookup, skill discovery, starred-repo search, and the skill builder. Baseline for every session.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

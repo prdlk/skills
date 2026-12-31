@@ -1,0 +1,10 @@
+{
+  "name": "docs",
+  "description": "Documentation sites with Blume, AGENTS.md hierarchies, and de-slopped prose.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

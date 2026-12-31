@@ -4,7 +4,11 @@
 #
 # Usage: .github/scripts/sync-skills.sh [skill...]   (default: every listed skill)
 #
-# Manifest entry: "<name>": { "repo": "owner/repo", "path": "dir/in/repo", "ref": "branch, tag, or commit" }
+# Manifest entry:
+#   "<name>": { "repo": "owner/repo", "path": "dir/in/repo", "ref": "branch, tag, or commit",
+#               "group": "plugin directory under plugins/" }
+# `group` is required: the skill is written to plugins/<group>/skills/<name>, and
+# plugins/<group>/.claude-plugin/plugin.json must already exist.
 # `ref` is optional (default: the repo's default branch); a full commit SHA pins
 # a skill that upstream has since removed. `path` may be "." for a repo whose
 # root is the skill. `commit` is written by this script.
@@ -17,7 +21,7 @@ set -euo pipefail
 
 root=$(git rev-parse --show-toplevel)
 manifest="$root/.github/skill-sources.json"
-skills_dir="$root/.github/skills"
+plugins_dir="$root/plugins"
 patches_dir="$root/.github/skill-patches"
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
@@ -65,8 +69,9 @@ while IFS=$'\t' read -r repo ref <&3; do
     .skills | to_entries[]
     | select(.value.repo == $repo and (.value.ref // "") == $ref and (.key | IN($sel[])))
     | .key' "$manifest")
-  mapfile -t paths < <(jq -r --argjson names "$(printf '%s\n' "${names[@]}" | jq -R . | jq -s .)" \
-    '.skills[$names[]].path' "$manifest")
+  names_json=$(printf '%s\n' "${names[@]}" | jq -R . | jq -s .)
+  mapfile -t paths < <(jq -r --argjson names "$names_json" '.skills[$names[]].path' "$manifest")
+  mapfile -t groups < <(jq -r --argjson names "$names_json" '.skills[$names[]].group // ""' "$manifest")
 
   echo "::group::$repo${ref:+@$ref} (${names[*]})"
   dir=$(mktemp -d "$work/repo.XXXXXX")
@@ -97,7 +102,22 @@ while IFS=$'\t' read -r repo ref <&3; do
   commit=$(git -C "$dir" rev-parse HEAD)
 
   for i in "${!names[@]}"; do
-    name=${names[i]} src="$dir/${paths[i]}" stage="$work/stage/${names[i]}" dest="$skills_dir/${names[i]}"
+    name=${names[i]} group=${groups[i]} src="$dir/${paths[i]}" stage="$work/stage/${names[i]}"
+    dest="$plugins_dir/$group/skills/$name"
+    if [[ -z $group || ! -f $plugins_dir/$group/.claude-plugin/plugin.json ]]; then
+      echo "::error::$name: manifest group '$group' is not a plugin under plugins/"
+      failed+=("$name")
+      continue
+    fi
+    clash=
+    for other in "$plugins_dir"/*/skills/"$name"; do
+      if [[ -e $other && $other != "$dest" ]]; then clash=$other; fi
+    done
+    if [[ -n $clash ]]; then
+      echo "::error::$name: already exists at ${clash#"$root"/}; move it or fix its group"
+      failed+=("$name")
+      continue
+    fi
     if [[ ! -f $src/SKILL.md ]]; then
       echo "::error::$name: $repo has no SKILL.md at ${paths[i]}"
       failed+=("$name")
@@ -121,6 +141,7 @@ while IFS=$'\t' read -r repo ref <&3; do
       continue
     fi
     rm -rf "$dest"
+    mkdir -p "${dest%/*}"
     mv "$stage" "$dest"
 
     recorded=$(jq -r --arg n "$name" '.skills[$n].commit // ""' "$manifest")

@@ -1,0 +1,10 @@
+{
+  "name": "orchestration",
+  "description": "Multi-agent work across worktrees with workmux and Orca: spawn, coordinate, rebase, merge, open PRs.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

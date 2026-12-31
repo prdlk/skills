@@ -2,8 +2,9 @@
 # Check, validate, and link skills in the prdlk/skills repository.
 #
 # Usage: skillctl.sh check-name <name>   name is valid and unused in the repo, manifest, and link dirs
-#        skillctl.sh validate <name>     .github/skills/<name> and its omp companions are well-formed
+#        skillctl.sh validate <name>     plugins/<group>/skills/<name> and its omp companions are well-formed
 #        skillctl.sh link <name>         symlink the skill and its omp companions into this machine
+#        skillctl.sh groups              list plugin groups: <group>\t<skill count>\t<description>
 #
 # Repository: $SKILLS_REPO, else the prdlk/skills checkout containing the working
 # directory, else the checkout this script lives in (never a plugin cache).
@@ -13,10 +14,13 @@
 # into the omp agent dir: agents/<agent>.md -> agents/, tools/<tool>/ -> tools/.
 set -euo pipefail
 
-usage() { sed -n '2,14s/^# \{0,1\}//p' "${BASH_SOURCE[0]}"; }
+usage() { sed -n '2,15s/^# \{0,1\}//p' "${BASH_SOURCE[0]}"; }
 die() { echo "skillctl: $*" >&2; exit 1; }
 
-is_repo() { [[ -d $1/.github/skills && -f $1/.github/skill-sources.json && $1 != */plugins/cache/* ]]; }
+is_repo() {
+  [[ -f $1/.claude-plugin/marketplace.json && -d $1/plugins && -f $1/.github/skill-sources.json &&
+    $1 != */plugins/cache/* ]]
+}
 
 find_repo() {
   local top
@@ -29,7 +33,7 @@ find_repo() {
     echo "$top"
     return
   fi
-  top=$(cd "$(dirname "$(realpath "${BASH_SOURCE[0]}")")/../../../.." && pwd)
+  top=$(cd "$(dirname "$(realpath "${BASH_SOURCE[0]}")")/../../../../.." && pwd)
   is_repo "$top" || die "no prdlk/skills checkout found; cd into one or set SKILLS_REPO"
   echo "$top"
 }
@@ -48,6 +52,14 @@ frontmatter() {
 
 in_manifest() { jq -e --arg n "$1" '.skills | has($n)' "$manifest" >/dev/null; }
 
+# plugins/<group>/skills/<name>; dies unless exactly one group holds the skill.
+skill_dir() {
+  local matches=("$repo"/plugins/*/skills/"$1")
+  [[ -e ${matches[0]} ]] || die "no skill '$1' under $repo/plugins/*/skills"
+  ((${#matches[@]} == 1)) || die "'$1' exists in several groups: ${matches[*]}"
+  echo "${matches[0]}"
+}
+
 # "<source>\t<dest>" for each omp companion of a skill directory.
 companions() {
   local dir=$1 f
@@ -64,7 +76,8 @@ check_name() {
   local name=$1 d
   [[ $name =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || die "'$name' is not kebab-case (a-z, 0-9, single hyphens)"
   ((${#name} <= 64)) || die "'$name' is longer than 64 characters"
-  [[ ! -e $repo/.github/skills/$name ]] || die "$repo/.github/skills/$name already exists"
+  local existing=("$repo"/plugins/*/skills/"$name")
+  [[ ! -e ${existing[0]} ]] || die "${existing[0]} already exists"
   ! in_manifest "$name" || die "'$name' is a vendored skill in $manifest"
   for d in "${link_dirs[@]}"; do
     [[ ! -e $d/$name && ! -L $d/$name ]] || die "$d/$name is already installed"
@@ -73,7 +86,8 @@ check_name() {
 }
 
 validate() {
-  local name=$1 dir=$repo/.github/skills/$1 errors=0 md desc link target f lines
+  local name=$1 dir errors=0 md desc link target f lines group
+  dir=$(skill_dir "$name")
   err() { echo "error: $*" >&2; errors=$((errors + 1)); }
   [[ -f $dir/SKILL.md ]] || die "no SKILL.md in $dir"
   md=$dir/SKILL.md
@@ -87,6 +101,11 @@ validate() {
     err "description is ${#desc} characters (max 1024)"
   fi
   ! in_manifest "$name" || err "'$name' is listed in $manifest; the sync workflow would overwrite it"
+  group=$(basename "$(dirname "$(dirname "$dir")")")
+  [[ $(jq -r .name "$repo/plugins/$group/.claude-plugin/plugin.json" 2>/dev/null) == "$group" ]] ||
+    err "plugins/$group/.claude-plugin/plugin.json must exist with name '$group'"
+  jq -e --arg s "./plugins/$group" '.plugins | any(.source == $s)' "$repo/.claude-plugin/marketplace.json" >/dev/null ||
+    err "no plugin with source ./plugins/$group in .claude-plugin/marketplace.json"
 
   while IFS= read -r -d '' f; do
     while IFS= read -r link; do
@@ -140,7 +159,8 @@ link_one() {
 }
 
 link() {
-  local name=$1 src=$repo/.github/skills/$1 d c dest status=0
+  local name=$1 src d c dest status=0
+  src=$(skill_dir "$name")
   [[ -f $src/SKILL.md ]] || die "no SKILL.md in $src"
   for d in "${link_dirs[@]}"; do
     link_one "$src" "$d/$name" || status=1
@@ -151,7 +171,18 @@ link() {
   return "$status"
 }
 
+list_groups() {
+  jq -r '.plugins[] | [.name, .description] | @tsv' "$repo/.claude-plugin/marketplace.json" |
+    while IFS=$'\t' read -r g desc; do
+      printf '%s\t%s\t%s\n' "$g" "$(find "$repo/plugins/$g/skills" -mindepth 2 -maxdepth 2 -name SKILL.md | wc -l)" "$desc"
+    done
+}
+
 case ${1:-} in
+groups)
+  (($# == 1)) || { usage >&2; exit 2; }
+  list_groups
+  ;;
 check-name | validate | link)
   (($# == 2)) || { usage >&2; exit 2; }
   "${1//-/_}" "$2"

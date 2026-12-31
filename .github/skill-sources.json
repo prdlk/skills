@@ -3,359 +3,429 @@
     "absurd": {
       "repo": "earendil-works/absurd",
       "path": "skills/absurd",
-      "commit": "eb362734b02e51a167a3cb0b5b306424f74406b2"
+      "commit": "eb362734b02e51a167a3cb0b5b306424f74406b2",
+      "group": "data"
     },
     "attach-db": {
       "repo": "duckdb/duckdb-skills",
       "path": "skills/attach-db",
-      "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+      "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "group": "data"
     },
     "blume": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume",
-      "commit": "901b79d01de1e89cb70c79073a86635be162a14e"
+      "commit": "901b79d01de1e89cb70c79073a86635be162a14e",
+      "group": "docs"
     },
     "blume-migrate": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume-migrate",
-      "commit": "901b79d01de1e89cb70c79073a86635be162a14e"
+      "commit": "901b79d01de1e89cb70c79073a86635be162a14e",
+      "group": "docs"
     },
     "blume-update-docs": {
       "repo": "haydenbleasel/blume",
       "path": "skills/blume-update-docs",
-      "commit": "901b79d01de1e89cb70c79073a86635be162a14e"
+      "commit": "901b79d01de1e89cb70c79073a86635be162a14e",
+      "group": "docs"
     },
     "cloudflare": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
-      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad"
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "group": "cloudflare"
     },
     "cloudflare-email-service": {
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare-email-service",
-      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad"
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "group": "cloudflare"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/codebase-design",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa"
+      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "group": "engineering"
     },
     "deepinit": {
       "repo": "Yeachan-Heo/oh-my-claudecode",
       "path": "skills/deepinit",
-      "commit": "64b4d84ff4f62b68307b01fa052d7dee4002e7d5"
+      "commit": "64b4d84ff4f62b68307b01fa052d7dee4002e7d5",
+      "group": "docs"
     },
     "design-taste-frontend": {
       "repo": "Leonxlnx/taste-skill",
       "path": "skills/taste-skill",
-      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "group": "design"
     },
     "duckdb-docs": {
       "repo": "duckdb/duckdb-skills",
       "path": "skills/duckdb-docs",
-      "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+      "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "group": "data"
     },
     "durable-objects": {
       "repo": "cloudflare/skills",
       "path": "skills/durable-objects",
-      "commit": "5108325ecceabc899c761e07aa617b09c02445ee"
+      "commit": "5108325ecceabc899c761e07aa617b09c02445ee",
+      "group": "cloudflare"
     },
     "find-skills": {
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
-      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e"
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "group": "core"
     },
     "golang-pro": {
       "repo": "Jeffallan/claude-skills",
       "path": "skills/golang-pro",
-      "commit": "67c1961b180dc92cf08983344627109e983e8f51"
+      "commit": "67c1961b180dc92cf08983344627109e983e8f51",
+      "group": "go"
     },
     "grill-me": {
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grill-me",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa"
+      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "group": "engineering"
     },
     "grill-with-docs": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/grill-with-docs",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa"
+      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "group": "engineering"
     },
     "grilling": {
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
-      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "group": "engineering"
     },
     "gum": {
       "repo": "hogdanish/dotfiles",
       "path": "claude-code/skills/gum",
-      "commit": "9048f07906aaccbdf69e80d3973d1e75d1eea794"
+      "commit": "9048f07906aaccbdf69e80d3973d1e75d1eea794",
+      "group": "devtools"
     },
     "high-end-visual-design": {
       "repo": "Leonxlnx/taste-skill",
       "path": "skills/soft-skill",
       "ref": "archive/taste-skill-v1.9",
-      "commit": "73adb37611dbaf84d996d01131ab90f711947383"
+      "commit": "73adb37611dbaf84d996d01131ab90f711947383",
+      "group": "design"
     },
     "improve-codebase-architecture": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/improve-codebase-architecture",
-      "commit": "558baad362af1352fb24c7998d758ba15ed8d581"
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "group": "engineering"
     },
     "interface-design": {
       "repo": "Dammyjay93/interface-design",
       "path": ".claude/skills/interface-design",
-      "commit": "2f9be3206855bcb2d1d0af262c8bae25cba6658d"
+      "commit": "2f9be3206855bcb2d1d0af262c8bae25cba6658d",
+      "group": "design"
     },
     "laws-of-ux": {
       "repo": "RoleModel/rolemodel-skills",
       "path": "skills/laws-of-ux",
       "ref": "v2026-07-17.2",
-      "commit": "230b5c8e2e5699eb0c7aa07bc8f23c8a530fd606"
+      "commit": "230b5c8e2e5699eb0c7aa07bc8f23c8a530fd606",
+      "group": "design"
     },
     "minimalist-ui": {
       "repo": "Leonxlnx/taste-skill",
       "path": "skills/minimalist-skill",
       "ref": "archive/taste-skill-v1.9",
-      "commit": "73adb37611dbaf84d996d01131ab90f711947383"
+      "commit": "73adb37611dbaf84d996d01131ab90f711947383",
+      "group": "design"
     },
     "mise-expert": {
       "repo": "samhvw8/dot-claude",
       "path": "skills/mise-expert",
-      "commit": "28c76162116d2eedab131c0e1548fdc76a2999f7"
+      "commit": "28c76162116d2eedab131c0e1548fdc76a2999f7",
+      "group": "devtools"
     },
     "no-ai-slop": {
       "repo": "petergyang/no-ai-slop",
       "path": "skills/no-ai-slop",
-      "commit": "000650b156983f5159695b441477f4e63b25dc85"
+      "commit": "000650b156983f5159695b441477f4e63b25dc85",
+      "group": "docs"
     },
     "obscura": {
       "repo": "h4ckf0r0day/obscura",
       "path": "skills/obscura",
-      "commit": "4eb123528b40c25ee015ed53b4ebdad4b9069898"
+      "commit": "4eb123528b40c25ee015ed53b4ebdad4b9069898",
+      "group": "browser"
     },
     "obsidian-vault": {
       "repo": "mattpocock/skills",
       "path": "skills/personal/obsidian-vault",
       "ref": "v1.1.0",
-      "commit": "d574778f94cf620fcc8ce741584093bc650a61d3"
+      "commit": "d574778f94cf620fcc8ce741584093bc650a61d3",
+      "group": "brain"
     },
     "openlogs-server-logs": {
       "repo": "charlietlamb/openlogs",
       "path": "skills/openlogs-server-logs",
-      "commit": "5ae124fd8cd337d7a908246d316912a6a03dc86b"
+      "commit": "5ae124fd8cd337d7a908246d316912a6a03dc86b",
+      "group": "devtools"
     },
     "pr-lens": {
       "repo": "coldteadotai/pr-lens",
       "path": "skills/pr-lens",
-      "commit": "239644a57716e2d49b879520b627a39dc2df8a4c"
+      "commit": "239644a57716e2d49b879520b627a39dc2df8a4c",
+      "group": "engineering"
     },
     "prototype": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/prototype",
-      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4"
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "group": "engineering"
     },
     "qa": {
       "repo": "mattpocock/skills",
       "path": "skills/deprecated/qa",
       "ref": "v1.1.0",
-      "commit": "d574778f94cf620fcc8ce741584093bc650a61d3"
+      "commit": "d574778f94cf620fcc8ce741584093bc650a61d3",
+      "group": "engineering"
     },
     "query": {
       "repo": "duckdb/duckdb-skills",
       "path": "skills/query",
-      "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+      "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "group": "data"
     },
     "react": {
       "repo": "vercel-labs/json-render",
       "path": "skills/react",
-      "commit": "0e1893d47fe889fdf0e31c567e81675104aaab00"
+      "commit": "0e1893d47fe889fdf0e31c567e81675104aaab00",
+      "group": "frontend"
     },
     "react-email": {
       "repo": "vercel-labs/json-render",
       "path": "skills/react-email",
-      "commit": "9301e64eb556f972c21eb471ae851603cab65e6b"
+      "commit": "9301e64eb556f972c21eb471ae851603cab65e6b",
+      "group": "frontend"
     },
     "remotion-best-practices": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-best-practices",
-      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d"
+      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d",
+      "group": "remotion"
     },
     "remotion-captions": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-captions",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-create": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-create",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-docs": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-docs",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-interactivity": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-interactivity",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-maps": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-maps",
-      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d"
+      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d",
+      "group": "remotion"
     },
     "remotion-markup": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-markup",
-      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d"
+      "commit": "f215c210d0047340c37a5050b02f26254be4cd7d",
+      "group": "remotion"
     },
     "remotion-multimedia": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-multimedia",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-render": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-render",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-saas": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-saas",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-studio": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-studio",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "remotion-upgrade": {
       "repo": "remotion-dev/remotion",
       "path": "packages/skills/skills/remotion-upgrade",
-      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b"
+      "commit": "fb520060e12d20a9fc01ebf00038e1b380d7131b",
+      "group": "remotion"
     },
     "request-refactor-plan": {
       "repo": "mattpocock/skills",
       "path": "skills/deprecated/request-refactor-plan",
       "ref": "v1.1.0",
-      "commit": "d574778f94cf620fcc8ce741584093bc650a61d3"
+      "commit": "d574778f94cf620fcc8ce741584093bc650a61d3",
+      "group": "engineering"
     },
     "resolving-merge-conflicts": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/resolving-merge-conflicts",
       "ref": "153fc1b93de6584562765cdce299324e1ff9e661",
-      "commit": "153fc1b93de6584562765cdce299324e1ff9e661"
+      "commit": "153fc1b93de6584562765cdce299324e1ff9e661",
+      "group": "engineering"
     },
     "rust-async-patterns": {
       "repo": "wshobson/agents",
       "path": "plugins/systems-programming/skills/rust-async-patterns",
-      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "group": "rust"
     },
     "rust-best-practices": {
       "repo": "apollographql/skills",
       "path": "skills/rust-best-practices",
-      "commit": "9dda1397730370aeb8df4ff8f2015c34c86b5003"
+      "commit": "9dda1397730370aeb8df4ff8f2015c34c86b5003",
+      "group": "rust"
     },
     "rust-skills": {
       "repo": "leonardomso/rust-skills",
       "path": ".",
-      "commit": "0e94a9e517cb2539bfd30694f5d785f610c27374"
+      "commit": "0e94a9e517cb2539bfd30694f5d785f610c27374",
+      "group": "rust"
     },
     "rust-testing": {
       "repo": "affaan-m/ECC",
       "path": "skills/rust-testing",
-      "commit": "3f14a103a8694e51c1df9a806217a6d0b5f7a6f7"
+      "commit": "3f14a103a8694e51c1df9a806217a6d0b5f7a6f7",
+      "group": "rust"
     },
     "setup-matt-pocock-skills": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "group": "engineering"
     },
     "shadcn": {
       "repo": "shadcn-ui/ui",
       "path": "skills/shadcn",
-      "commit": "db0811dbe099233011f2329ecbf66bc75698616e"
+      "commit": "db0811dbe099233011f2329ecbf66bc75698616e",
+      "group": "frontend"
     },
     "stop-slop": {
       "repo": "hardikpandya/stop-slop",
       "path": ".",
-      "commit": "8da1f030185bdfe8471220585162991eaeb970e9"
+      "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+      "group": "docs"
     },
     "tanstack-form": {
       "repo": "tanstack-skills/tanstack-skills",
       "path": "plugins/tanstack-form/skills/tanstack-form",
-      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03"
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "group": "frontend"
     },
     "tanstack-integration-best-practices": {
       "repo": "DeckardGer/tanstack-agent-skills",
       "path": "skills/tanstack-integration",
-      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b"
+      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "group": "frontend"
     },
     "tanstack-query-best-practices": {
       "repo": "DeckardGer/tanstack-agent-skills",
       "path": "skills/tanstack-query",
-      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b"
+      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "group": "frontend"
     },
     "tanstack-router-best-practices": {
       "repo": "DeckardGer/tanstack-agent-skills",
       "path": "skills/tanstack-router",
-      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b"
+      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "group": "frontend"
     },
     "tanstack-start-best-practices": {
       "repo": "DeckardGer/tanstack-agent-skills",
       "path": "skills/tanstack-start",
-      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b"
+      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "group": "frontend"
     },
     "tanstack-table": {
       "repo": "tanstack-skills/tanstack-skills",
       "path": "plugins/tanstack-table/skills/tanstack-table",
-      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03"
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "group": "frontend"
     },
     "tdd": {
       "repo": "mattpocock/skills",
       "path": "skills/engineering/tdd",
-      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da"
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "group": "engineering"
     },
     "tldraw-offline": {
       "repo": "NousResearch/hermes-agent",
       "path": "optional-skills/creative/tldraw-offline",
-      "commit": "e04a4ab4bfee575d5913795132c4c6c849997efc"
+      "commit": "e04a4ab4bfee575d5913795132c4c6c849997efc",
+      "group": "design"
     },
     "typescript-expert": {
       "repo": "remix-run/remix",
       "path": ".agents/skills/typescript-expert",
-      "commit": "b4185ba2de72eb4062d31d2178fd7f53e07811f0"
+      "commit": "b4185ba2de72eb4062d31d2178fd7f53e07811f0",
+      "group": "typescript"
     },
     "ui-ux-pro-max": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
-      "commit": "336a501bafa5d34c3d91f39b45d35636d410252b"
+      "commit": "336a501bafa5d34c3d91f39b45d35636d410252b",
+      "group": "design"
     },
     "uv-package-manager": {
       "repo": "wshobson/agents",
       "path": "plugins/python-development/skills/uv-package-manager",
-      "commit": "42203085cfc5736204bf0f6d436dff7e1da0bf3f"
+      "commit": "42203085cfc5736204bf0f6d436dff7e1da0bf3f",
+      "group": "python"
     },
     "web-design-guidelines": {
       "repo": "vercel-labs/agent-skills",
       "path": "skills/web-design-guidelines",
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "group": "design"
     },
     "web-perf": {
       "repo": "cloudflare/skills",
       "path": "skills/web-perf",
-      "commit": "5108325ecceabc899c761e07aa617b09c02445ee"
+      "commit": "5108325ecceabc899c761e07aa617b09c02445ee",
+      "group": "frontend"
     },
     "workers-best-practices": {
       "repo": "cloudflare/skills",
       "path": "skills/workers-best-practices",
-      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913"
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "group": "cloudflare"
     },
     "wrangler": {
       "repo": "cloudflare/skills",
       "path": "skills/wrangler",
-      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913"
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "group": "cloudflare"
     }
   }
 }

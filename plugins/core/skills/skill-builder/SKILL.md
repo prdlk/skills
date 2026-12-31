@@ -1,13 +1,13 @@
 ---
 name: skill-builder
-description: Builds a new agent skill in the prdlk/skills repository from documentation links, then links it into this machine's agent skill directories. Interviews the user at length for purpose and context, reads the links with Exa, distills library docs with Context7, and runs a gap analysis before writing. Use for "/skills:build-new-skill <name>", "build/create/make a new skill", or "turn these docs into a skill"; not for editing vendored skills listed in .github/skill-sources.json.
+description: Builds a new agent skill in the prdlk/skills repository from documentation links, then links it into this machine's agent skill directories. Interviews the user at length for purpose and context, reads the links with Exa, distills library docs with Context7, and runs a gap analysis before writing. Use for "/core:build-new-skill <name>", "build/create/make a new skill", or "turn these docs into a skill"; not for editing vendored skills listed in .github/skill-sources.json.
 ---
 
 # Skill builder
 
-Turn a skill name plus documentation links into a finished skill at `.github/skills/<name>/` in the prdlk/skills repository, linked into this machine's agents. omp is the primary harness: the steps below use omp tools (`todo`, `ask`, `task`, `web_search`, `read`, `bash`) and omp internal URLs (`skill://`, `local://`).
+Turn a skill name plus documentation links into a finished skill at `plugins/<group>/skills/<name>/` in the prdlk/skills repository, linked into this machine's agents. omp is the primary harness: the steps below use omp tools (`todo`, `ask`, `task`, `web_search`, `read`, `bash`) and omp internal URLs (`skill://`, `local://`).
 
-Invocation: `/skills:build-new-skill <name-of-skill> [doc-url ...]` (plugin command), or `/skill:skill-builder <name> [doc-url ...]`. The first argument is the skill name; the rest are documentation sources.
+Invocation: `/core:build-new-skill <name-of-skill> [doc-url ...]` (plugin command), or `/skill:skill-builder <name> [doc-url ...]`. The first argument is the skill name; the rest are documentation sources.
 
 Helpers run directly by their skill URL from `bash`: `skill://skill-builder/scripts/skillctl.sh` and `skill://skill-builder/scripts/exa.sh`. `skillctl.sh` finds the prdlk/skills checkout from the working directory, else from its own location, else from `$SKILLS_REPO`.
 
@@ -23,13 +23,16 @@ Helpers run directly by their skill URL from `bash`: `skill://skill-builder/scri
 
 Start with `todo` `init`, one task per step below; each must finish before the next begins.
 
-### 1. Check the name
+### 1. Check the name and pick the group
 
 ```sh
 skill://skill-builder/scripts/skillctl.sh check-name <name>
+skill://skill-builder/scripts/skillctl.sh groups
 ```
 
-The script rejects names that aren't kebab-case, are longer than 64 characters, or collide with a repo skill, a manifest entry, or an installed skill. On failure, show the reason and ask for another name.
+`check-name` rejects names that aren't kebab-case, are longer than 64 characters, or collide with a skill in any group, a manifest entry, or an installed skill. On failure, show the reason and ask for another name.
+
+`groups` prints each plugin group as `<group>\t<skill count>\t<description>`. Put a group question in the first `ask` form: one radio per existing group, your recommendation preselected. Create a new group only when the user explicitly chooses one (the automatic Other answer, kebab-case), following the Groups section of [references/authoring.md](references/authoring.md), before writing the skill.
 
 ### 2. Collect sources
 
@@ -68,10 +71,10 @@ Propose an omp companion only when prose instructions in `SKILL.md` would not be
 
 | Companion | Where it lives | Propose it when |
 |---|---|---|
-| Slash command | `commands/<cmd>.md` at the repository root, run as `/skills:<cmd>` | the user asked for an entry point that takes arguments |
-| Subagent | `.github/skills/<name>/agents/<agent>.md` | a recurring, separable delegation (research, review) needs its own instructions, tool limits, or structured output |
-| Custom tool | `.github/skills/<name>/tools/<tool>/index.ts` | the agent needs a validated, typed operation, such as an internal API call or an invariant check |
-| Script | `.github/skills/<name>/scripts/<verb>.sh` | a multi-step or error-prone shell sequence would otherwise be repeated |
+| Slash command | `plugins/<group>/commands/<cmd>.md`, run as `/<group>:<cmd>` | the user asked for an entry point that takes arguments |
+| Subagent | `plugins/<group>/skills/<name>/agents/<agent>.md` | a recurring, separable delegation (research, review) needs its own instructions, tool limits, or structured output |
+| Custom tool | `plugins/<group>/skills/<name>/tools/<tool>/index.ts` | the agent needs a validated, typed operation, such as an internal API call or an invariant check |
+| Script | `plugins/<group>/skills/<name>/scripts/<verb>.sh` | a multi-step or error-prone shell sequence would otherwise be repeated |
 
 Present every proposal in one `ask` form, one checkbox per item, nothing preselected, each with its name, purpose, inputs, outputs, and why prose is not enough. Build only what the user checks. If nothing qualifies, say so and build none.
 
@@ -88,7 +91,7 @@ skill://skill-builder/scripts/skillctl.sh link <name>
 
 `validate` checks the frontmatter, relative links, user-specific paths, script permissions, and companion structure; fix every error it reports. Run each approved script once with `--help` and once on a real input.
 
-`link` symlinks `.github/skills/<name>` into `<omp agent dir>/skills` (so the working copy outranks the plugin's cached copy), `~/.agents/skills` (Codex, opencode, Gemini CLI, and others), and `~/.claude/skills` (Claude Code). It links `agents/*.md` into `<omp agent dir>/agents/` and `tools/<tool>/` into `<omp agent dir>/tools/`. It never overwrites an entry that isn't already its own link. `SKILL_LINK_DIRS="dir:dir"` replaces the skill link directories.
+`link` symlinks `plugins/<group>/skills/<name>` into `<omp agent dir>/skills` (so the working copy outranks the plugin's cached copy), `~/.agents/skills` (Codex, opencode, Gemini CLI, and others), and `~/.claude/skills` (Claude Code). It links `agents/*.md` into `<omp agent dir>/agents/` and `tools/<tool>/` into `<omp agent dir>/tools/`. It never overwrites an entry that isn't already its own link. `SKILL_LINK_DIRS="dir:dir"` replaces the skill link directories.
 
 Then `read skill://<name>`: omp rediscovers skills on an unknown name, so this proves the link works and loads the skill into the current session.
 
@@ -98,4 +101,4 @@ Report the files created, the link paths, the validation result, open questions,
 
 - the skill and subagents: live now
 - custom tools: start a new omp session, then check `/tools`
-- slash commands: commit, push, run `omp plugin upgrade skills@prdlk`, then `/reload-plugins`; until then, use `/skill:<name>`
+- slash commands: commit, push, run `omp plugin upgrade <group>@prdlk`, then `/reload-plugins`; until then, use `/skill:<name>`

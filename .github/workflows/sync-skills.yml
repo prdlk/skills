@@ -34,12 +34,12 @@ jobs:
       - name: Commit and push
         if: ${{ !cancelled() }}
         run: |
-          git add -A .github/skills .github/skill-sources.json
+          git add -A plugins .github/skill-sources.json
           if git diff --cached --quiet; then
             echo "Skills are up to date."
             exit 0
           fi
-          body=$(git diff --cached --name-only -- .github/skills | cut -d/ -f3 | sort -u |
+          body=$(git diff --cached --name-only -- plugins | cut -d/ -f4 | sort -u |
             jq -Rr --slurpfile m .github/skill-sources.json '
               . as $n | $m[0].skills[$n] | select(.) | "- \($n): \(.repo)@\(.commit[:12])"')
           git -c user.name="github-actions[bot]" \

@@ -3,24 +3,46 @@
 ## Layout
 
 ```
-.github/skills/<name>/
+plugins/<group>/skills/<name>/
   SKILL.md                  required; the only file loaded when the skill triggers
   references/*.md           optional; detail loaded on demand, one level deep
   scripts/*                 approved helper scripts, executable
   agents/<agent>.md         approved omp subagents; linked into <omp agent dir>/agents/
   tools/<tool>/index.ts     approved omp custom tools; linked into <omp agent dir>/tools/
   assets/*                  optional; templates or files the skill copies, never loaded as context
-commands/<cmd>.md           approved slash commands, at the repository root; run as /skills:<cmd>
+plugins/<group>/commands/<cmd>.md   approved slash commands; run as /<group>:<cmd>
 ```
 
 `agents/` and `tools/` are omp-only. Every other harness ignores them, so `SKILL.md` must still work without them; say so where it delegates or calls a tool ("if the `x` tool is unavailable, run …").
+
+## Groups
+
+Each directory under `plugins/` is one installable plugin (`<group>@prdlk`). A skill lives in exactly one group, and skill names are unique across all groups. `skillctl.sh groups` lists the existing groups.
+
+Adding a group means two files:
+
+- `plugins/<group>/.claude-plugin/plugin.json`:
+
+  ```json
+  {
+    "name": "<group>",
+    "description": "<description>",
+    "author": { "name": "prdlk", "url": "https://github.com/prdlk" },
+    "repository": "https://github.com/prdlk/skills",
+    "skills": "./skills/"
+  }
+  ```
+
+- a `{ "name": "<group>", "source": "./plugins/<group>", "description": "<description>" }` entry appended to `plugins` in `.claude-plugin/marketplace.json`, with the same description.
+
+`skillctl.sh validate` checks both.
 
 ## Frontmatter
 
 ```yaml
 ---
 name: <name>            # equals the directory name: kebab-case, at most 64 characters
-description: <text>     # at most 1024 characters, one line; omp requires it for .github/skills
+description: <text>     # at most 1024 characters, one line; omp requires it
 ---
 ```
 
@@ -58,7 +80,7 @@ Distilled on <YYYY-MM-DD> from:
 
 ## Slash commands
 
-Location: `commands/<cmd>.md` at the repository root. The `skills@prdlk` plugin exposes it as `/skills:<cmd>` in omp and Claude Code. Keep it thin: it hands off to the skill and doesn't repeat the skill's instructions.
+Location: `plugins/<group>/commands/<cmd>.md`. The `<group>@prdlk` plugin exposes it as `/<group>:<cmd>` in omp and Claude Code. Keep it thin: it hands off to the skill and doesn't repeat the skill's instructions.
 
 ```markdown
 ---
@@ -74,11 +96,11 @@ Details: $@[2:]
 
 omp argument syntax (one-based): `$1`, `$2` for positional arguments; `$@` or `$ARGUMENTS` for all of them; `$@[2:]` for everything from the second; `$@[2:1]` for exactly the second. Quote arguments that contain spaces; there are no backslash escapes. After the `$` substitution omp renders Handlebars: `{{default (arg 1) "the current branch"}}` and `{{#if args}}…{{/if}}`. Use Handlebars only for defaults or conditional sections; Claude Code shows it literally. Add `side: true` for a read-only question that should run as a `/btw` side query without steering the current turn.
 
-Names must be unique across built-in, skill, and other plugin commands. A new command appears after `omp plugin upgrade skills@prdlk` and `/reload-plugins`.
+Names must be unique across built-in, skill, and other plugin commands. A new command appears after `omp plugin upgrade <group>@prdlk` and `/reload-plugins`.
 
 ## Subagents
 
-Location: `.github/skills/<name>/agents/<agent>.md`; the filename equals `name`. Add one only for a recurring, separable delegation.
+Location: `plugins/<group>/skills/<name>/agents/<agent>.md`; the filename equals `name`. Add one only for a recurring, separable delegation.
 
 ```markdown
 ---
@@ -101,7 +123,7 @@ Put the changing work in the `task` call, not in the definition. Omit `tools` on
 
 ## Custom tools
 
-Location: `.github/skills/<name>/tools/<tool>/index.ts`. Custom tools run as trusted code with the user's permissions, so propose one only for a narrow, typed operation that a script and prose can't make reliable.
+Location: `plugins/<group>/skills/<name>/tools/<tool>/index.ts`. Custom tools run as trusted code with the user's permissions, so propose one only for a narrow, typed operation that a script and prose can't make reliable.
 
 ```ts
 import type { CustomToolFactory } from "@oh-my-pi/pi-coding-agent";

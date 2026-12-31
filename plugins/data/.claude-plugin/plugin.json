@@ -1,10 +1,10 @@
 {
-  "name": "skills",
-  "description": "All prdlk skills.",
+  "name": "data",
+  "description": "DuckDB querying and docs, and Absurd durable workflows.",
   "author": {
     "name": "prdlk",
     "url": "https://github.com/prdlk"
   },
   "repository": "https://github.com/prdlk/skills",
-  "skills": "./.github/skills/"
+  "skills": "./skills/"
 }

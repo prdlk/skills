@@ -1,0 +1,10 @@
+{
+  "name": "design",
+  "description": "UI and visual design direction, UX laws, design critique, tldraw canvases.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

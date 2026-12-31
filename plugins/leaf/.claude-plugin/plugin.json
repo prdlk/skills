@@ -1,0 +1,10 @@
+{
+  "name": "leaf",
+  "description": "Show documents, plans, and diffs to a human for review in the leaf terminal reader.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

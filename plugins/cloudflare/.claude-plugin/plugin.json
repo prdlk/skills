@@ -1,0 +1,10 @@
+{
+  "name": "cloudflare",
+  "description": "Cloudflare developer platform and Zero Trust: Workers, Durable Objects, Agents SDK, Sandbox, storage, CLIs.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}

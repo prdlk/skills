@@ -1,0 +1,10 @@
+{
+  "name": "go",
+  "description": "Idiomatic, concurrent Go.",
+  "author": {
+    "name": "prdlk",
+    "url": "https://github.com/prdlk"
+  },
+  "repository": "https://github.com/prdlk/skills",
+  "skills": "./skills/"
+}
